@@ -12,10 +12,10 @@ This way, you can do whatever you want on your host machine without worrying abo
 <details>
 <summary>🦺 Setup</summary>
 
-- [🚧 Prerequisites](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md)
-    - [Docker Install](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md#docker)
-    - [Dev Container Install](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md#dev-container-)
-- [🚀 Quick Start](./0-Setup/2.%20Getting%20Started/🚀%20Getting%20Started.md)
+- [🚧 Prerequisites](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites)
+    - [Docker Install](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#docker-)
+    - [Dev Container Install](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#dev-container-)
+- [🚀 Quick Start](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%80-Getting-Started)
 </details>
 
 <details>

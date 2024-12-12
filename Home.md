@@ -12,10 +12,10 @@ This way, you can do whatever you want on your host machine without worrying abo
 <details>
 <summary>🦺 Setup</summary>
 
-- [🚧 Prerequisites]()
-    - [Docker Install]()
-    - [Dev Container Install]()
-- [🚀 Quick Start]()
+- [🚧 Prerequisites](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md)
+    - [Docker Install](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md#docker)
+    - [Dev Container Install](./0-Setup/1.%20Prerequisites/🚧%20Prerequisites.md#dev-container-)
+- [🚀 Quick Start](./0-Setup/2.%20Getting%20Started/🚀%20Getting%20Started.md)
 </details>
 
 <details>

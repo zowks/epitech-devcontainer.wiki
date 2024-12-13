@@ -9,17 +9,12 @@ In our case, the [epitech-devcontainer](https://github.com/zowks/epitech-devcont
 This way, you can do whatever you want on your host machine without worrying about the impact on your Epitech projects. *(Update your system, Install new packages, Change your operating system, Buy a new computer, etc.)*
 
 ## 📚 Table of contents
-<details>
-<summary>🦺 Setup</summary>
 
+### 🦺 Setup
 - [🚧 Prerequisites](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites)
-    - [Docker Install](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#docker-)
-    - [Dev Container Install](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#dev-container-)
+    - [Docker 🐳](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#docker-)
+    - [Dev Container 📦](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%A7-Prerequisites#dev-container-)
 - [🚀 Quick Start](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%80-Getting-Started)
-</details>
-
-<details>
-<summary></summary>
-
--
-</details>
+    - [Pulling the image 📥](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%80-Getting-Started#pulling-the-image-)
+    - [Configuration file 📂](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%80-Getting-Started#configuration-file-)
+    - [Start the devcontainer 🔌](https://github.com/zowks/epitech-devcontainer/wiki/%F0%9F%9A%80-Getting-Started#start-the-devcontainer-)

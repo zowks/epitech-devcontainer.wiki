@@ -21,6 +21,6 @@ Otherwise, depending on your operating system, you can follow the official insta
 ### Dev Container 📦
 This step depends on your IDE/needs:
 - If you're using **VSCode**, install the [Dev Container extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) from the marketplace.
-- For **IntelliJ IDEA** users, simply enable the built-in Dev Container plugin *(note that this is early support and may not work as expected)*.
+- For **JetBrains IDE** users, simply enable the built-in Dev Containers plugin: `Ctrl+Alt+S`>`Plugins`>`Dev Containers` *(note that this is early support and may not work as expected)*.
 - If you want to use the container in your **terminal**, you can install the [Dev Container CLI](https://github.com/devcontainers/cli) using your package manager.
 - For **other configurations**, please refer to the [official documentation](https://containers.dev/supporting).
